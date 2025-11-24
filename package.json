@@ -1,0 +1,17 @@
+{
+  "name": "repro-timezonecomplete-108",
+  "version": "1.0.0",
+  "description": "",
+  "license": "MIT",
+  "author": "",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "npm run build && vite preview"
+  },
+  "dependencies": {
+    "timezonecomplete": "^5.15.0",
+    "vite": "^7.0.0"
+  }
+}
